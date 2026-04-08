@@ -1,0 +1,5 @@
+{
+  "name": "Apex Simulation v10",
+  "description": "A PhD-level biomechanical kinematics engine simulating a Theraphosidae (tarantula) with procedural IK, alternating tetrapod gait, dynamic terrain adaptation, and advanced Kajiya-Kay fur shading.",
+  "requestFramePermissions": []
+}
